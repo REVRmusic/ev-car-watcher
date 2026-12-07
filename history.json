@@ -31,14 +31,14 @@
     "first_seen": "2026-11-09T01:43:06.628074",
     "initial_price": 35990,
     "current_price": 34990,
-    "last_seen": "2026-12-04T15:29:51.802515",
+    "last_seen": "2026-12-07T20:21:17.776414",
     "title": "Skoda Enyaq"
   },
   "48b38fa3-5889-41e9-9e98-99212dc81036": {
     "first_seen": "2026-11-09T01:43:06.628074",
     "initial_price": 36000,
     "current_price": 36000,
-    "last_seen": "2026-12-04T15:29:51.802515",
+    "last_seen": "2026-12-07T20:21:17.776414",
     "title": "Skoda Enyaq"
   },
   "35c64ed5-07cd-4051-8f22-4054f3bc6d20": {
@@ -52,7 +52,7 @@
     "first_seen": "2026-11-09T01:43:06.628074",
     "initial_price": 39990,
     "current_price": 39490,
-    "last_seen": "2026-12-04T15:29:51.802515",
+    "last_seen": "2026-12-07T20:21:17.776414",
     "title": "Skoda Enyaq"
   },
   "aade09aa-60b4-4973-8471-ff0cd9140a83": {
@@ -129,7 +129,7 @@
     "first_seen": "2026-11-09T01:43:08.041021",
     "initial_price": 28990,
     "current_price": 28990,
-    "last_seen": "2026-12-04T15:29:52.641786",
+    "last_seen": "2026-12-07T20:21:19.132618",
     "title": "Ford Mustang Mach-E"
   },
   "b00bc1b3-93b3-4c82-85fc-c0c8cae3df82": {
@@ -150,7 +150,7 @@
     "first_seen": "2026-11-09T01:43:08.041021",
     "initial_price": 32990,
     "current_price": 32990,
-    "last_seen": "2026-12-04T15:29:52.641786",
+    "last_seen": "2026-12-07T20:21:19.132618",
     "title": "Ford Mustang Mach-E"
   },
   "32b49c51-6485-48dd-93ba-5fd3f4c27ea9": {
@@ -255,7 +255,7 @@
     "first_seen": "2026-11-09T01:43:11.058691",
     "initial_price": 24490,
     "current_price": 24490,
-    "last_seen": "2026-12-04T15:29:54.511185",
+    "last_seen": "2026-12-07T20:21:21.030172",
     "title": "Hyundai IONIQ 5"
   },
   "8fa2eece-91cd-4aa1-be7c-bede819116f7": {
@@ -269,7 +269,7 @@
     "first_seen": "2026-11-09T01:43:11.058691",
     "initial_price": 34990,
     "current_price": 34990,
-    "last_seen": "2026-12-04T15:29:54.511185",
+    "last_seen": "2026-12-07T20:21:21.030172",
     "title": "Hyundai IONIQ 5"
   },
   "80880808-8dad-4a83-b0ca-83a397727d71": {
@@ -283,14 +283,14 @@
     "first_seen": "2026-11-09T01:43:11.058691",
     "initial_price": 44490,
     "current_price": 44490,
-    "last_seen": "2026-12-04T15:29:54.511185",
+    "last_seen": "2026-12-07T20:21:21.030172",
     "title": "Hyundai IONIQ 5"
   },
   "177a8712-1fbb-4b44-8739-0607462575ba": {
     "first_seen": "2026-11-09T01:43:11.058691",
     "initial_price": 48182,
     "current_price": 47830,
-    "last_seen": "2026-12-04T15:29:54.511185",
+    "last_seen": "2026-12-07T20:21:21.030172",
     "title": "Hyundai IONIQ 5"
   },
   "93061866-c135-42b1-b82b-38ff98f9da07": {
@@ -318,7 +318,7 @@
     "first_seen": "2026-11-09T01:43:11.058691",
     "initial_price": 50999,
     "current_price": 50999,
-    "last_seen": "2026-12-04T15:29:54.511185",
+    "last_seen": "2026-12-07T20:21:21.030172",
     "title": "Hyundai IONIQ 5"
   },
   "355cac37-6ff9-4137-84c9-c59ff4a88607": {
@@ -374,7 +374,7 @@
     "first_seen": "2026-11-09T01:43:12.445819",
     "initial_price": 30880,
     "current_price": 29880,
-    "last_seen": "2026-12-04T15:29:55.334706",
+    "last_seen": "2026-12-07T20:21:22.354435",
     "title": "Kia EV6"
   },
   "8ae2238c-bf13-4426-bfac-a6de567087c3": {
@@ -388,7 +388,7 @@
     "first_seen": "2026-11-09T01:43:12.445819",
     "initial_price": 31990,
     "current_price": 30990,
-    "last_seen": "2026-12-04T15:29:55.334706",
+    "last_seen": "2026-12-07T20:21:22.354435",
     "title": "Kia EV6"
   },
   "55f5283f-65de-4972-baa3-ed4bfaecf6c0": {
@@ -402,7 +402,7 @@
     "first_seen": "2026-11-09T01:43:12.445819",
     "initial_price": 32490,
     "current_price": 32490,
-    "last_seen": "2026-12-04T15:29:55.334706",
+    "last_seen": "2026-12-07T20:21:22.354435",
     "title": "Kia EV6"
   },
   "18fc2d97-d82b-4775-9681-2c1ed39479af": {
@@ -430,7 +430,7 @@
     "first_seen": "2026-11-09T01:43:12.445819",
     "initial_price": 39990,
     "current_price": 39990,
-    "last_seen": "2026-12-04T15:29:55.334706",
+    "last_seen": "2026-12-07T20:21:22.354435",
     "title": "Kia EV6"
   },
   "dc6ea669-56e7-4a4a-885d-e1df96a93d08": {
@@ -444,14 +444,14 @@
     "first_seen": "2026-11-09T01:43:12.445819",
     "initial_price": 45480,
     "current_price": 43980,
-    "last_seen": "2026-12-04T15:29:55.334706",
+    "last_seen": "2026-12-07T20:21:22.354435",
     "title": "Kia EV6"
   },
   "e86d6082-ac4f-4976-bc00-0a953e0a891a": {
     "first_seen": "2026-11-09T01:43:12.445819",
     "initial_price": 53200,
     "current_price": 53200,
-    "last_seen": "2026-12-04T15:29:55.334706",
+    "last_seen": "2026-12-07T20:21:22.354435",
     "title": "Kia EV6"
   },
   "d9bdf9bd-e276-4d2a-b2c2-f4cbf6d3ce81": {
@@ -485,8 +485,8 @@
   "95dbbe33-b899-4a91-a00b-a23b5795487c": {
     "first_seen": "2026-11-09T01:43:13.885929",
     "initial_price": 25880,
-    "current_price": 25480,
-    "last_seen": "2026-12-04T15:29:56.089988",
+    "current_price": 24880,
+    "last_seen": "2026-12-07T20:21:23.211850",
     "title": "Kia Niro"
   },
   "007eb6b6-7d88-4e3b-a956-b9fd18fb202a": {
@@ -535,7 +535,7 @@
     "first_seen": "2026-11-09T01:43:13.885929",
     "initial_price": 29900,
     "current_price": 29900,
-    "last_seen": "2026-12-04T15:29:56.089988",
+    "last_seen": "2026-12-07T20:21:23.211850",
     "title": "Kia Niro"
   },
   "3dc61bd0-fd2a-45a0-b412-2d1456cb59af": {
@@ -661,7 +661,7 @@
     "first_seen": "2026-11-09T01:43:18.016878",
     "initial_price": 33990,
     "current_price": 33990,
-    "last_seen": "2026-12-04T15:29:58.755013",
+    "last_seen": "2026-12-07T20:21:25.820783",
     "title": "Peugeot 3008"
   },
   "87f0ed06-3329-417a-9fc1-6643875ffb2f": {
@@ -745,7 +745,7 @@
     "first_seen": "2026-11-09T01:43:18.016878",
     "initial_price": 40699,
     "current_price": 40699,
-    "last_seen": "2026-12-04T15:29:58.755013",
+    "last_seen": "2026-12-07T20:21:25.820783",
     "title": "Peugeot 3008"
   },
   "7e78e2c7-52d9-41fe-8767-743496c07ee7": {
@@ -787,7 +787,7 @@
     "first_seen": "2026-11-09T03:04:20.438119",
     "initial_price": 32490,
     "current_price": 32490,
-    "last_seen": "2026-12-04T15:30:23.172154",
+    "last_seen": "2026-12-07T20:21:55.518457",
     "title": "Kia EV6 Electrique 77.4 kWh GT Line 4WD"
   },
   "autohero_YA18945": {
@@ -822,7 +822,7 @@
     "first_seen": "2026-11-09T13:09:29.036598",
     "initial_price": 28450,
     "current_price": 28450,
-    "last_seen": "2026-12-04T15:29:54.511185",
+    "last_seen": "2026-12-07T20:21:21.030172",
     "title": "Hyundai IONIQ 5"
   },
   "51bbcde6-20d2-472a-ad23-5865fef8bd25": {
@@ -857,14 +857,14 @@
     "first_seen": "2026-11-13T14:58:59.418059",
     "initial_price": 41490,
     "current_price": 41490,
-    "last_seen": "2026-12-04T15:29:51.802515",
+    "last_seen": "2026-12-07T20:21:17.776414",
     "title": "Skoda Enyaq"
   },
   "654e45d7-8ff4-45f5-8fee-3c808a216872": {
     "first_seen": "2026-11-13T14:58:59.418059",
     "initial_price": 41490,
     "current_price": 41490,
-    "last_seen": "2026-12-04T15:29:51.802515",
+    "last_seen": "2026-12-07T20:21:17.776414",
     "title": "Skoda Enyaq"
   },
   "5c47cbfd-4f48-42ca-a5e2-a693904cbbd6": {
@@ -899,21 +899,21 @@
     "first_seen": "2026-11-13T14:59:01.138767",
     "initial_price": 23999,
     "current_price": 22499,
-    "last_seen": "2026-12-04T15:29:53.583371",
+    "last_seen": "2026-12-07T20:21:20.098185",
     "title": "Renault Megane E-Tech"
   },
   "6cca574c-cd16-4303-ac30-a4965592576c": {
     "first_seen": "2026-11-13T14:59:03.780893",
     "initial_price": 34990,
     "current_price": 34990,
-    "last_seen": "2026-12-04T15:29:55.334706",
+    "last_seen": "2026-12-07T20:21:22.354435",
     "title": "Kia EV6"
   },
   "b2696937-20bc-454c-be32-63fd964844f9": {
     "first_seen": "2026-11-13T14:59:07.179440",
     "initial_price": 29990,
-    "current_price": 29990,
-    "last_seen": "2026-12-04T15:29:58.755013",
+    "current_price": 30900,
+    "last_seen": "2026-12-07T20:21:25.820783",
     "title": "Peugeot 3008"
   },
   "d8215ecb-ee04-4b94-92ea-3d9f22bbfbe2": {
@@ -941,35 +941,35 @@
     "first_seen": "2026-11-19T16:10:14.404858",
     "initial_price": 29980,
     "current_price": 29980,
-    "last_seen": "2026-12-04T15:29:52.641786",
+    "last_seen": "2026-12-07T20:21:19.132618",
     "title": "Ford Mustang Mach-E"
   },
   "7d8ac40a-d4cd-4b9a-9a51-4a5f4191b8ce": {
     "first_seen": "2026-11-19T16:10:15.203427",
     "initial_price": 23290,
     "current_price": 22690,
-    "last_seen": "2026-12-04T15:29:53.583371",
+    "last_seen": "2026-12-07T20:21:20.098185",
     "title": "Renault Megane E-Tech"
   },
   "d68eaa07-dced-4756-9cef-b7c7c083ff64": {
     "first_seen": "2026-11-19T16:10:16.820116",
     "initial_price": 34990,
     "current_price": 34990,
-    "last_seen": "2026-12-04T15:29:55.334706",
+    "last_seen": "2026-12-07T20:21:22.354435",
     "title": "Kia EV6"
   },
   "c5c72821-f69e-4e9f-aa43-984f88a31cc7": {
     "first_seen": "2026-11-19T16:10:16.820116",
     "initial_price": 34990,
     "current_price": 34990,
-    "last_seen": "2026-12-04T15:29:55.334706",
+    "last_seen": "2026-12-07T20:21:22.354435",
     "title": "Kia EV6"
   },
   "1f010ead-b6ae-4614-acaa-fa93cdc0aeec": {
     "first_seen": "2026-11-19T16:10:18.024925",
     "initial_price": 26090,
     "current_price": 25490,
-    "last_seen": "2026-12-04T15:29:56.089988",
+    "last_seen": "2026-12-07T20:21:23.211850",
     "title": "Kia Niro"
   },
   "6f92cf74-564c-4331-a077-6ef694fde2cc": {
@@ -1025,7 +1025,7 @@
     "first_seen": "2026-11-19T16:10:48.258192",
     "initial_price": 26090,
     "current_price": 25490,
-    "last_seen": "2026-12-04T15:30:23.172250",
+    "last_seen": "2026-12-07T20:21:55.518534",
     "title": "Kia Niro Electrique 64 kWh Premium"
   },
   "a0a2e97a-d9ec-4b5c-b21e-142b96a50043": {
@@ -1039,7 +1039,7 @@
     "first_seen": "2026-11-22T14:57:34.672059",
     "initial_price": 21990,
     "current_price": 21990,
-    "last_seen": "2026-12-04T15:29:53.583371",
+    "last_seen": "2026-12-07T20:21:20.098185",
     "title": "Renault Megane E-Tech"
   },
   "0ad134bb-4fcd-460b-8dc9-d380cb5c6c32": {
@@ -1060,14 +1060,14 @@
     "first_seen": "2026-11-22T14:57:36.334974",
     "initial_price": 39390,
     "current_price": 38790,
-    "last_seen": "2026-12-04T15:29:55.334706",
+    "last_seen": "2026-12-07T20:21:22.354435",
     "title": "Kia EV6"
   },
   "3ce4c0ef-a05e-4648-8887-fb14bec43159": {
     "first_seen": "2026-11-22T14:57:36.334974",
     "initial_price": 39990,
     "current_price": 39390,
-    "last_seen": "2026-12-04T15:29:55.334706",
+    "last_seen": "2026-12-07T20:21:22.354435",
     "title": "Kia EV6"
   },
   "b4d8a315-e477-4340-8e12-89ed889c3499": {
@@ -1081,14 +1081,14 @@
     "first_seen": "2026-11-22T14:57:37.170275",
     "initial_price": 27999,
     "current_price": 27999,
-    "last_seen": "2026-12-04T15:29:56.089988",
+    "last_seen": "2026-12-07T20:21:23.211850",
     "title": "Kia Niro"
   },
   "80b84779-8312-4c91-89ef-c4a7127bddb4": {
     "first_seen": "2026-11-22T14:57:37.170275",
     "initial_price": 31480,
     "current_price": 31480,
-    "last_seen": "2026-12-04T15:29:56.089988",
+    "last_seen": "2026-12-07T20:21:23.211850",
     "title": "Kia Niro"
   },
   "d5f04f65-801a-4778-90c2-a416d0252250": {
@@ -1102,7 +1102,7 @@
     "first_seen": "2026-11-25T17:41:38.682426",
     "initial_price": 29990,
     "current_price": 29990,
-    "last_seen": "2026-12-04T15:29:52.641786",
+    "last_seen": "2026-12-07T20:21:19.132618",
     "title": "Ford Mustang Mach-E"
   },
   "c552d458-bef5-4fea-bb5f-9099831fa4a6": {
@@ -1116,77 +1116,77 @@
     "first_seen": "2026-11-25T17:41:42.824711",
     "initial_price": 26990,
     "current_price": 26990,
-    "last_seen": "2026-12-04T15:29:56.089988",
+    "last_seen": "2026-12-07T20:21:23.211850",
     "title": "Kia Niro"
   },
   "5f1b6f4f-2e2d-4e4e-8236-222b13808f6f": {
     "first_seen": "2026-11-25T17:41:42.824711",
     "initial_price": 27999,
     "current_price": 27999,
-    "last_seen": "2026-12-04T15:29:56.089988",
+    "last_seen": "2026-12-07T20:21:23.211850",
     "title": "Kia Niro"
   },
   "e0b9a84e-65fb-4d05-b315-b9f509fd9156": {
     "first_seen": "2026-11-25T17:41:46.098248",
     "initial_price": 33699,
     "current_price": 34999,
-    "last_seen": "2026-12-04T15:29:58.755013",
+    "last_seen": "2026-12-07T20:21:25.820783",
     "title": "Peugeot 3008"
   },
   "8d557ea4-bfba-4d81-aba5-516bb428913e": {
     "first_seen": "2026-11-25T17:41:46.098248",
     "initial_price": 33990,
     "current_price": 33990,
-    "last_seen": "2026-12-04T15:29:58.755013",
+    "last_seen": "2026-12-07T20:21:25.820783",
     "title": "Peugeot 3008"
   },
   "4d693437-0fe3-49ae-936f-f7ad37f71e12": {
     "first_seen": "2026-11-25T17:41:46.098248",
     "initial_price": 34899,
     "current_price": 34599,
-    "last_seen": "2026-12-04T15:29:58.755013",
+    "last_seen": "2026-12-07T20:21:25.820783",
     "title": "Peugeot 3008"
   },
   "bb46bfa3-7629-4661-a579-219a9e453d3a": {
     "first_seen": "2026-11-25T17:41:46.098248",
     "initial_price": 35699,
     "current_price": 35699,
-    "last_seen": "2026-12-04T15:29:58.755013",
+    "last_seen": "2026-12-07T20:21:25.820783",
     "title": "Peugeot 3008"
   },
   "e02efb80-4fe1-4eec-9719-d8fd8672b2f2": {
     "first_seen": "2026-11-25T17:41:46.098248",
     "initial_price": 37499,
     "current_price": 37499,
-    "last_seen": "2026-12-04T15:29:58.755013",
+    "last_seen": "2026-12-07T20:21:25.820783",
     "title": "Peugeot 3008"
   },
   "36541b83-01d0-4421-a008-726f5edf17d0": {
     "first_seen": "2026-11-25T17:41:46.098248",
     "initial_price": 38000,
     "current_price": 38000,
-    "last_seen": "2026-12-04T15:29:58.755013",
+    "last_seen": "2026-12-07T20:21:25.820783",
     "title": "Peugeot 3008"
   },
   "7ee3fc24-64bf-4b37-a192-ee35cbe576d3": {
     "first_seen": "2026-11-25T17:41:46.098248",
     "initial_price": 38890,
     "current_price": 38890,
-    "last_seen": "2026-12-04T15:29:58.755013",
+    "last_seen": "2026-12-07T20:21:25.820783",
     "title": "Peugeot 3008"
   },
   "3a886c6e-c616-44a8-80a1-211526319b25": {
     "first_seen": "2026-11-25T17:41:46.098248",
     "initial_price": 38899,
     "current_price": 38899,
-    "last_seen": "2026-12-04T15:29:58.755013",
+    "last_seen": "2026-12-07T20:21:25.820783",
     "title": "Peugeot 3008"
   },
   "a3c997ad-6207-4b92-b715-9f3ed11a8b00": {
     "first_seen": "2026-11-25T17:41:46.098248",
     "initial_price": 39999,
     "current_price": 39999,
-    "last_seen": "2026-12-04T15:29:58.755013",
+    "last_seen": "2026-12-07T20:21:25.820783",
     "title": "Peugeot 3008"
   },
   "autohero_FV27860": {
@@ -1200,14 +1200,14 @@
     "first_seen": "2026-11-28T15:53:52.848099",
     "initial_price": 23490,
     "current_price": 22990,
-    "last_seen": "2026-12-04T15:29:53.583371",
+    "last_seen": "2026-12-07T20:21:20.098185",
     "title": "Renault Megane E-Tech"
   },
   "c7187a9e-2a13-4bd4-bc5f-0adc75cb75a1": {
     "first_seen": "2026-11-28T15:53:54.303538",
     "initial_price": 30990,
     "current_price": 30990,
-    "last_seen": "2026-12-04T15:29:54.511185",
+    "last_seen": "2026-12-07T20:21:21.030172",
     "title": "Hyundai IONIQ 5"
   },
   "cd3cc180-1093-4776-a86f-833728eee865": {
@@ -1221,28 +1221,28 @@
     "first_seen": "2026-11-28T15:53:55.219528",
     "initial_price": 28990,
     "current_price": 28990,
-    "last_seen": "2026-12-04T15:29:55.334706",
+    "last_seen": "2026-12-07T20:21:22.354435",
     "title": "Kia EV6"
   },
   "43b43c38-df60-49f3-abfc-e775689d2b4e": {
     "first_seen": "2026-12-02T03:46:44.693607",
     "initial_price": 37990,
     "current_price": 37990,
-    "last_seen": "2026-12-04T15:29:51.802515",
+    "last_seen": "2026-12-07T20:21:17.776414",
     "title": "Skoda Enyaq"
   },
   "3b3c5d0e-937e-4082-a219-a65732a70abe": {
     "first_seen": "2026-12-02T03:46:44.693607",
     "initial_price": 41950,
     "current_price": 41950,
-    "last_seen": "2026-12-04T15:29:51.802515",
+    "last_seen": "2026-12-07T20:21:17.776414",
     "title": "Skoda Enyaq"
   },
   "0c6bcd9d-4d7b-46ca-92e1-684d220ca37f": {
     "first_seen": "2026-12-02T03:46:45.561178",
     "initial_price": 28890,
     "current_price": 28890,
-    "last_seen": "2026-12-04T15:29:52.641786",
+    "last_seen": "2026-12-07T20:21:19.132618",
     "title": "Ford Mustang Mach-E"
   },
   "6f652367-ecb7-4766-abc3-c1edd36347cf": {
@@ -1256,42 +1256,42 @@
     "first_seen": "2026-12-02T03:46:48.183114",
     "initial_price": 31990,
     "current_price": 31990,
-    "last_seen": "2026-12-04T15:29:55.334706",
+    "last_seen": "2026-12-07T20:21:22.354435",
     "title": "Kia EV6"
   },
   "41dde85c-f9a2-4f66-8e51-406f53ce8071": {
     "first_seen": "2026-12-02T03:46:49.338290",
     "initial_price": 30399,
     "current_price": 30399,
-    "last_seen": "2026-12-04T15:29:56.089988",
+    "last_seen": "2026-12-07T20:21:23.211850",
     "title": "Kia Niro"
   },
   "75badeca-9684-44af-9ff3-a7827762e9da": {
     "first_seen": "2026-12-02T03:46:51.947960",
     "initial_price": 39990,
     "current_price": 39990,
-    "last_seen": "2026-12-04T15:29:58.755013",
+    "last_seen": "2026-12-07T20:21:25.820783",
     "title": "Peugeot 3008"
   },
   "75991de1-756e-45b3-ab4e-203fdaa60092": {
     "first_seen": "2026-12-04T15:29:52.641786",
     "initial_price": 31990,
     "current_price": 31990,
-    "last_seen": "2026-12-04T15:29:52.641786",
+    "last_seen": "2026-12-07T20:21:19.132618",
     "title": "Ford Mustang Mach-E"
   },
   "27358b60-3b01-47e2-8af1-d8ee285c218e": {
     "first_seen": "2026-12-04T15:29:53.583371",
     "initial_price": 23499,
     "current_price": 23499,
-    "last_seen": "2026-12-04T15:29:53.583371",
+    "last_seen": "2026-12-07T20:21:20.098185",
     "title": "Renault Megane E-Tech"
   },
   "5b5a633d-1ee2-4223-87d5-537498ece0d9": {
     "first_seen": "2026-12-04T15:29:54.511185",
     "initial_price": 30990,
     "current_price": 30990,
-    "last_seen": "2026-12-04T15:29:54.511185",
+    "last_seen": "2026-12-07T20:21:21.030172",
     "title": "Hyundai IONIQ 5"
   },
   "1ac25351-b741-431d-87bf-0d74f463467a": {
@@ -1305,7 +1305,35 @@
     "first_seen": "2026-12-04T15:29:56.889147",
     "initial_price": 39990,
     "current_price": 39990,
-    "last_seen": "2026-12-04T15:29:56.889147",
+    "last_seen": "2026-12-07T20:21:24.132676",
     "title": "BYD Seal U"
+  },
+  "e04ec73f-c67a-4a82-9819-b411f5e86a5e": {
+    "first_seen": "2026-12-07T20:21:17.776414",
+    "initial_price": 32990,
+    "current_price": 32990,
+    "last_seen": "2026-12-07T20:21:17.776414",
+    "title": "Skoda Enyaq"
+  },
+  "e3553a87-4ba3-4b0e-8536-9a1635f4f70e": {
+    "first_seen": "2026-12-07T20:21:20.098185",
+    "initial_price": 22980,
+    "current_price": 22980,
+    "last_seen": "2026-12-07T20:21:20.098185",
+    "title": "Renault Megane E-Tech"
+  },
+  "bb2da719-ef1c-4c7a-9faf-8c7647c0f760": {
+    "first_seen": "2026-12-07T20:21:22.354435",
+    "initial_price": 32990,
+    "current_price": 32990,
+    "last_seen": "2026-12-07T20:21:22.354435",
+    "title": "Kia EV6"
+  },
+  "7644e675-5e35-4a1a-a6b8-286ff5cfa67f": {
+    "first_seen": "2026-12-07T20:21:25.820783",
+    "initial_price": 38900,
+    "current_price": 38900,
+    "last_seen": "2026-12-07T20:21:25.820783",
+    "title": "Peugeot 3008"
   }
 }

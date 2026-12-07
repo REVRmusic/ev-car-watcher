@@ -839,6 +839,94 @@
           "mens_mai_2027_mixify": 266.44
         }
       }
+    },
+    {
+      "timestamp": "2026-12-07T20:21:55.519872",
+      "date": "2026-12-07",
+      "budget_ceiling_standard": 25631.14,
+      "budget_ceiling_mixify": 30256.14,
+      "models": {
+        "skoda_enyaq_80": {
+          "min": 32990,
+          "avg": 38298,
+          "median": 39490,
+          "count": 8,
+          "in_budget": 0,
+          "price_mai_2027": 30947,
+          "mens_mai_2027_7k": 384.02,
+          "mens_mai_2027_mixify": 310.92
+        },
+        "mustang_mache_er": {
+          "min": 28890,
+          "avg": 30471,
+          "median": 29990,
+          "count": 6,
+          "in_budget": 0,
+          "price_mai_2027": 27101,
+          "mens_mai_2027_7k": 323.23,
+          "mens_mai_2027_mixify": 250.13
+        },
+        "megane_etech_iconic": {
+          "min": 21990,
+          "avg": 22774,
+          "median": 22980,
+          "count": 6,
+          "in_budget": 6,
+          "price_mai_2027": 20628,
+          "mens_mai_2027_7k": 220.92,
+          "mens_mai_2027_mixify": 147.83
+        },
+        "hyundai_ioniq_5": {
+          "min": 24490,
+          "avg": 36653,
+          "median": 34990,
+          "count": 8,
+          "in_budget": 1,
+          "price_mai_2027": 22974,
+          "mens_mai_2027_7k": 258.0,
+          "mens_mai_2027_mixify": 184.9
+        },
+        "kia_ev6": {
+          "min": 28990,
+          "avg": 36009,
+          "median": 34990,
+          "count": 15,
+          "in_budget": 0,
+          "price_mai_2027": 27195,
+          "mens_mai_2027_7k": 324.72,
+          "mens_mai_2027_mixify": 251.62
+        },
+        "kia_niro_ev_premium": {
+          "min": 24880,
+          "avg": 27847,
+          "median": 27999,
+          "count": 9,
+          "in_budget": 3,
+          "price_mai_2027": 23340,
+          "mens_mai_2027_7k": 263.79,
+          "mens_mai_2027_mixify": 190.69
+        },
+        "byd_seal_u_design": {
+          "min": 39990,
+          "avg": 39990,
+          "median": 39990,
+          "count": 1,
+          "in_budget": 0,
+          "price_mai_2027": 37514,
+          "mens_mai_2027_7k": 487.81,
+          "mens_mai_2027_mixify": 414.71
+        },
+        "peugeot_e3008_gt": {
+          "min": 30900,
+          "avg": 36932,
+          "median": 38000,
+          "count": 14,
+          "in_budget": 0,
+          "price_mai_2027": 28987,
+          "mens_mai_2027_7k": 353.04,
+          "mens_mai_2027_mixify": 279.94
+        }
+      }
     }
   ]
 }
