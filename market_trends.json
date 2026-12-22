@@ -1249,6 +1249,84 @@
           "mens_mai_2027_mixify": 272.51
         }
       }
+    },
+    {
+      "timestamp": "2026-12-22T14:42:48.635453",
+      "date": "2026-12-22",
+      "budget_ceiling_standard": 25631.14,
+      "budget_ceiling_mixify": 30256.14,
+      "models": {
+        "skoda_enyaq_80": {
+          "min": 29690,
+          "avg": 31973,
+          "median": 32990,
+          "count": 6,
+          "in_budget": 0,
+          "price_mai_2027": 27852,
+          "mens_mai_2027_7k": 335.1,
+          "mens_mai_2027_mixify": 262.0
+        },
+        "mustang_mache_er": {
+          "min": 28290,
+          "avg": 31371,
+          "median": 31990,
+          "count": 6,
+          "in_budget": 0,
+          "price_mai_2027": 26538,
+          "mens_mai_2027_7k": 314.33,
+          "mens_mai_2027_mixify": 241.23
+        },
+        "megane_etech_iconic": {
+          "min": 21990,
+          "avg": 22411,
+          "median": 22390,
+          "count": 6,
+          "in_budget": 6,
+          "price_mai_2027": 20628,
+          "mens_mai_2027_7k": 220.92,
+          "mens_mai_2027_mixify": 147.83
+        },
+        "hyundai_ioniq_5": {
+          "min": 28450,
+          "avg": 38041,
+          "median": 44490,
+          "count": 6,
+          "in_budget": 0,
+          "price_mai_2027": 26688,
+          "mens_mai_2027_7k": 316.7,
+          "mens_mai_2027_mixify": 243.6
+        },
+        "kia_ev6": {
+          "min": 25880,
+          "avg": 33808,
+          "median": 33999,
+          "count": 17,
+          "in_budget": 0,
+          "price_mai_2027": 24278,
+          "mens_mai_2027_7k": 278.61,
+          "mens_mai_2027_mixify": 205.51
+        },
+        "kia_niro_ev_premium": {
+          "min": 24880,
+          "avg": 27455,
+          "median": 27499,
+          "count": 5,
+          "in_budget": 1,
+          "price_mai_2027": 23340,
+          "mens_mai_2027_7k": 263.79,
+          "mens_mai_2027_mixify": 190.69
+        },
+        "peugeot_e3008_gt": {
+          "min": 30399,
+          "avg": 36736,
+          "median": 37499,
+          "count": 15,
+          "in_budget": 0,
+          "price_mai_2027": 28517,
+          "mens_mai_2027_7k": 345.61,
+          "mens_mai_2027_mixify": 272.51
+        }
+      }
     }
   ]
 }
